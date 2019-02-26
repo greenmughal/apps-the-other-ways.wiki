@@ -12,6 +12,26 @@ https://github.com/mbuczko/awesome-clojure
 ### Lancaster (Apache Avro library)
 https://github.com/deercreeklabs/lancaster
 
+## Relational Databases
+http://sqlkorma.com/
+
+https://www.hugsql.org/
+
+https://github.com/krisajenkins/yesql
+
+https://github.com/clojure/java.jdbc
+
+https://github.com/jkk/honeysql
+
+https://github.com/r0man/sqlingvo
+
+https://adambard.com/blog/clojure-sql-libs-compared/
+
+https://github.com/yogthos/migratus
+
+http://www.luminusweb.net/docs/database.html
+
+
 
 # Cloud Apis
 https://github.com/mcohen01/amazonica
